@@ -1,0 +1,51 @@
+{
+ "name": "MétrOHNome : métronome et accordeur",
+ "short_name": "MétrOHNome",
+ "description": "Métronome et accordeur de l’Orchestre d’Harmonie de Nœux-les-Mines",
+ "lang": "fr",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#2d2f36",
+ "theme_color": "#2d2f36",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "id": "./index.html",
+ "categories": [
+  "music",
+  "utilities"
+ ],
+ "screenshots": [
+  {
+   "src": "screenshots/metronome.jpg",
+   "sizes": "540x951",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "Métronome à balancier"
+  },
+  {
+   "src": "screenshots/accordeur.jpg",
+   "sizes": "540x951",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "Accordeur par instrument"
+  }
+ ]
+}
